@@ -1,6 +1,6 @@
 {
-  "version": "2.7.1",
-  "hash": "sha256-WRmzJFdUtmIjFddkT2fYmrJVKBrtUjnPM0BRYEj6yag=",
+  "version": "2.8.0",
+  "hash": "sha256-83ThFdwsqv0F3YID/gtwcTH1Z7rVz35qgn1E9it96OY=",
   "skip": [
     "2.6.8"
   ]
